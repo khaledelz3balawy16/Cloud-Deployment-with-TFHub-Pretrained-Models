@@ -1,22 +1,7 @@
-# Cloud-Deployment-with-TFHub-Pretrained-Models
-### **📌 Cloud Deployment with TFHub & Pretrained Models**  
+# Pretrained Image Detection and Classification
 
-#### **Project Description:**  
-This notebook demonstrates **cloud-based deployment** using **TensorFlow Hub** and **pretrained models** for **object detection and image classification**. We will utilize **Faster R-CNN** for detection and **VGG16** for classification, leveraging cloud-based models for efficient inference.  
+The notebook runs object detection with Torchvision Faster R-CNN and TensorFlow Hub Faster R-CNN, then classifies an image with Keras VGG16. It uses PyTorch, TensorFlow, TensorFlow Hub, OpenCV, Pillow, NumPy, and Matplotlib. The repository contains notebook inference examples, not a deployed service.
 
-#### **Key Objectives:**  
-✅ Load models from **TFHub** & **PyTorch**  
-✅ Perform **object detection** using Faster R-CNN  
-✅ Classify images using **VGG16**  
-✅ Optimize cloud-based inference for deployment  
+## Data and run
 
-#### **Notebook Sections:**  
-1. **🔹 Setup & Dependencies**  
-2. **🔹 Object Detection (PyTorch Faster R-CNN)**  
-3. **🔹 Object Detection (TFHub Faster R-CNN)**  
-4. **🔹 Image Classification (VGG16 Keras)**  
-5. **🔹 Results & Visualization**  
-
-⚡ **Why Cloud Deployment?**  
-Using **TFHub & cloud models** enables faster inference without high local computation requirements, making AI more scalable and accessible.  
-
+The notebook expects an image at `/kaggle/input/carrr-r/AMG GTR  4K.jpg`; that image is not included. Open it in a notebook environment with the image at that path, or update the path. A setup cell installs some packages; the repository has no dependency manifest.
